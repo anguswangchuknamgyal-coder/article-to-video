@@ -1,0 +1,31 @@
+# ─── 隐私 / 个人内容（绝不上传）──────────────────────────────
+# 个人录音样本（用于克隆声线，含私人内容）
+录音素材/
+voice_reference/
+*.m4a
+*.wav
+*.mp3
+# 个人文章原稿与成品视频
+文章/
+成品/
+# 克隆后的真实声线配置（含 voiceId）；用 config/voice.example.json 作模板
+config/voice.json
+config/*.local.json
+.env
+.env.*
+# 本机绝对路径 / 个人权限配置
+.claude/
+.DS_Store
+**/.DS_Store
+
+# ─── 运行产物 ───────────────────────────────────────────────
+work/
+out/
+renders/
+*.mp4
+*.log
+
+# ─── 依赖 / 构建缓存 ────────────────────────────────────────
+node_modules/
+remotion/node_modules/
+remotion/.remotion/

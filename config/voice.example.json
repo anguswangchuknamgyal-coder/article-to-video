@@ -1,0 +1,9 @@
+{
+  "_comment": "复制为 voice.json 或直接跑 scripts/voice-setup.mjs 自动生成。voiceId 为 MiniMax 克隆后的自定义声线 id。voiceSetting 已按『平和、语气平稳不忽高忽低』调好：emotion=neutral（不带戏剧起伏）、speed 略慢、pitch=0（音高不漂移）。",
+  "baseUrl": "https://api.minimaxi.com/v1",
+  "model": "speech-02-hd",
+  "voiceId": "REPLACE_WITH_YOUR_CLONED_VOICE_ID",
+  "voiceSetting": { "speed": 0.92, "vol": 1.0, "pitch": 0, "emotion": "neutral" },
+  "audioSetting": { "sampleRate": 32000, "bitrate": 128000, "format": "mp3", "channel": 1 },
+  "ttsConcurrency": 4
+}
